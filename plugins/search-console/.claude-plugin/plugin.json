@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "hypd-search-console",
+  "displayName": "Search Console by HYPD AI",
+  "version": "1.0.0",
+  "description": "Analyze Google Search Console in plain language: performance reports, traffic drops, indexing checks, ranking opportunities, keyword cannibalization and sitemap health. Read-only: HYPD never requests indexing, submits sitemaps or changes your properties.",
+  "author": {
+    "name": "HYPD AI",
+    "email": "support@hypd.ai",
+    "url": "https://www.hypd.ai"
+  },
+  "homepage": "https://www.hypd.ai",
+  "documentationUrl": "https://docs.hypd.ai/",
+  "supportUrl": "https://www.hypd.ai/contact",
+  "privacyPolicyUrl": "https://www.hypd.ai/privacy",
+  "termsOfServiceUrl": "https://www.hypd.ai/terms",
+  "repository": "https://github.com/HYPD-AI/claude-plugins",
+  "license": "MIT",
+  "icon": "./assets/icon.png",
+  "keywords": [
+    "search console",
+    "google search console",
+    "seo",
+    "technical seo",
+    "seo report",
+    "indexing",
+    "keyword rankings",
+    "sitemaps"
+  ]
+}

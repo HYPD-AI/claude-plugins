@@ -1,0 +1,23 @@
+{
+  "name": "hypd",
+  "owner": {
+    "name": "HYPD AI",
+    "email": "support@hypd.ai",
+    "url": "https://www.hypd.ai"
+  },
+  "metadata": {
+    "description": "HYPD plugins for Claude: marketing data analysis on top of HYPD's MCP servers."
+  },
+  "plugins": [
+    {
+      "name": "hypd-search-console",
+      "source": "./plugins/search-console",
+      "version": "1.0.0",
+      "displayName": "Search Console by HYPD AI",
+      "description": "Analyze Google Search Console in plain language: performance reports, traffic drops, indexing checks, ranking opportunities, keyword cannibalization and sitemap health. Read-only.",
+      "category": "marketing",
+      "homepage": "https://www.hypd.ai",
+      "license": "MIT"
+    }
+  ]
+}
