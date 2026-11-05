@@ -18,6 +18,16 @@
       "category": "marketing",
       "homepage": "https://www.hypd.ai",
       "license": "MIT"
+    },
+    {
+      "name": "hypd-keyword-research",
+      "source": "./plugins/keyword-research",
+      "version": "1.0.0",
+      "displayName": "Keyword Research by HYPD AI",
+      "description": "Keyword research for paid search and SEO: keyword ideas, search volumes, CPCs, competition and ad traffic forecasts by country and language. Read-only.",
+      "category": "marketing",
+      "homepage": "https://www.hypd.ai",
+      "license": "MIT"
     }
   ]
 }

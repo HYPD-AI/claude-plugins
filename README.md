@@ -5,6 +5,7 @@ Plugins that let Claude analyze your marketing data through HYPD's MCP servers. 
 | Plugin | Folder | MCP server |
 | --- | --- | --- |
 | Search Console by HYPD AI | `plugins/search-console` | `searchconsole.hypd.ai/mcp` |
+| Keyword Research by HYPD AI | `plugins/keyword-research` | `keywordresearch.hypd.ai/mcp` |
 
 ## Install
 

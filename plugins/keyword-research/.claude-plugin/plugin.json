@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "hypd-keyword-research",
+  "displayName": "Keyword Research by HYPD AI",
+  "version": "1.0.0",
+  "description": "Keyword research for paid search and SEO: keyword ideas, search volumes, CPCs, competition and ad traffic forecasts by country and language, with Google Keyword Planner data when Google Ads is connected. Read-only: HYPD never creates or changes campaigns.",
+  "author": {
+    "name": "HYPD AI",
+    "email": "support@hypd.ai",
+    "url": "https://www.hypd.ai"
+  },
+  "homepage": "https://www.hypd.ai",
+  "documentationUrl": "https://docs.hypd.ai/",
+  "supportUrl": "https://www.hypd.ai/contact",
+  "privacyPolicyUrl": "https://www.hypd.ai/privacy",
+  "termsOfServiceUrl": "https://www.hypd.ai/terms",
+  "repository": "https://github.com/HYPD-AI/claude-plugins",
+  "license": "MIT",
+  "icon": "./assets/icon.png",
+  "keywords": [
+    "keyword research",
+    "keyword planner",
+    "search volume",
+    "cpc",
+    "google ads",
+    "ppc",
+    "seo keywords",
+    "ad forecast"
+  ]
+}

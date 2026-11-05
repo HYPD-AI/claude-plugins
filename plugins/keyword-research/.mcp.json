@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hypd-keyword-research": {
+      "type": "http",
+      "url": "https://keywordresearch.hypd.ai/mcp"
+    }
+  }
+}
