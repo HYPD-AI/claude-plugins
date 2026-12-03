@@ -1,4 +1,4 @@
-# HYPD for Google Search Console
+# SEO Reports by HYPD for Google Search Console
 
 Analyze your Google Search Console data in plain language with Claude. Connect a property, then ask for an SEO report, why traffic dropped, whether a page is indexed, which queries are close to page one, where two pages compete for one keyword, or whether Google reads your sitemaps.
 

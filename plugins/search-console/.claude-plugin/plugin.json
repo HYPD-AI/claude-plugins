@@ -1,9 +1,9 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "hypd-search-console",
-  "displayName": "HYPD for Google Search Console",
+  "displayName": "SEO Reports by HYPD for Google Search Console",
   "version": "1.0.0",
-  "description": "Analyze Google Search Console in plain language: performance reports, traffic drops, indexing checks, ranking opportunities, keyword cannibalization and sitemap health. Read-only: HYPD never requests indexing, submits sitemaps or changes your properties.",
+  "description": "SEO analysis on your Google Search Console data in plain language: GSC performance reports, traffic drops, indexing checks, ranking opportunities, keyword cannibalization and sitemap health. Read-only: HYPD never requests indexing, submits sitemaps or changes your properties.",
   "author": {
     "name": "HYPD AI",
     "email": "contact@hypd.ai",
