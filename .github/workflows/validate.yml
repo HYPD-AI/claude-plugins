@@ -14,10 +14,16 @@ jobs:
           find . -name '*.json' -not -path './.git/*' -print0 | xargs -0 -n1 jq empty
       - name: Install Claude Code
         run: npm install -g @anthropic-ai/claude-code@latest
-      - name: Plugin validation (strict)
+      - name: Plugin validation (strict, no directory warnings)
         run: |
+          # --strict passes with directory warnings (an icon path to a missing file), so fail on those too.
           for dir in plugins/*/; do
-            claude plugin validate "$dir" --strict
+            out=$(claude plugin validate "$dir" --strict 2>&1) || { echo "$out"; exit 1; }
+            echo "$out"
+            if grep -qE '⚠|warning' <<<"$out"; then
+              echo "::error::$dir: plugin directory warnings"
+              exit 1
+            fi
           done
       - name: Versions match marketplace.json
         run: |
