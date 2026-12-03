@@ -12,6 +12,8 @@ description: Find out why organic traffic from Google dropped, using Search Cons
    - `dimensions: ["page"]`: if a few pages account for most of the lost clicks, the problem is on those pages.
    - `dimensions: ["query"]`: if many queries lost position at once, suspect a ranking change across the site.
    - `dimensions: ["device"]` and `["country"]`: a drop on one device or in one market narrows the cause.
+
+   If a comparison response says `current_truncated` or `previous_truncated`, a row missing from one period doesn't prove it appeared or disappeared. Say so instead of reporting it as new or lost.
 5. Separate the kind of loss for the main losers:
    - Impressions down and position stable means less search demand; check whether the query is seasonal.
    - Position down means lost rankings.

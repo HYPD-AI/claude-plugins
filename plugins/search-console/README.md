@@ -1,4 +1,4 @@
-# Search Console by HYPD AI
+# HYPD for Google Search Console
 
 Analyze your Google Search Console data in plain language with Claude. Connect a property, then ask for an SEO report, why traffic dropped, whether a page is indexed, which queries are close to page one, where two pages compete for one keyword, or whether Google reads your sitemaps.
 
@@ -13,9 +13,9 @@ Analyze your Google Search Console data in plain language with Claude. Connect a
 
 ## Use it
 
-In Claude Code: `/plugin install hypd-search-console --marketplace HYPD-AI/claude-plugins`. In claude.ai, Cowork or the desktop app, add it from **Plugins**.
+In Claude Code: `/plugin marketplace add HYPD-AI/claude-plugins`, then `/plugin install hypd-search-console@hypd`. In claude.ai, Cowork or the desktop app, add it from **Plugins**.
 
-1. Install the plugin, then connect **Search Console by HYPD AI** from the plugin's **Connectors** tab and sign in with your HYPD account.
+1. Install the plugin, then connect **HYPD for Google Search Console** from the plugin's **Connectors** tab and sign in with your HYPD account.
 2. Connect Google Search Console in HYPD and select a property.
 3. Ask, for example: "Give me an SEO report for last month", "Why did my organic traffic drop last week?" or "Is https://example.com/pricing indexed?"
 

@@ -1,17 +1,17 @@
 {
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "hypd-search-console",
-  "displayName": "Search Console by HYPD AI",
+  "displayName": "HYPD for Google Search Console",
   "version": "1.0.0",
   "description": "Analyze Google Search Console in plain language: performance reports, traffic drops, indexing checks, ranking opportunities, keyword cannibalization and sitemap health. Read-only: HYPD never requests indexing, submits sitemaps or changes your properties.",
   "author": {
     "name": "HYPD AI",
-    "email": "support@hypd.ai",
+    "email": "contact@hypd.ai",
     "url": "https://www.hypd.ai"
   },
   "homepage": "https://www.hypd.ai",
-  "documentationUrl": "https://docs.hypd.ai/",
-  "supportUrl": "https://www.hypd.ai/contact",
+  "documentationUrl": "https://feedback.hypd.ai/en/help/articles/1532868-google-search-console-connector",
+  "supportUrl": "mailto:contact@hypd.ai",
   "privacyPolicyUrl": "https://www.hypd.ai/privacy",
   "termsOfServiceUrl": "https://www.hypd.ai/terms",
   "repository": "https://github.com/HYPD-AI/claude-plugins",
