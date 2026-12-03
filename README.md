@@ -20,6 +20,8 @@ In Claude Code:
 
 ## Releasing
 
-Raise `version` in the plugin's `.claude-plugin/plugin.json` and in `.claude-plugin/marketplace.json` on every change. The directory picks up new commits on `main`, scans them, and an Anthropic reviewer publishes each version.
+Develop on `main`. The directory tracks one branch per plugin, `release/search-console` and `release/keyword-research`, not `main`. To release, fast-forward the plugin's release branch to a commit on `main`. The directory scans the new commit, and an Anthropic reviewer publishes each version.
+
+Raise `version` in the plugin's `.claude-plugin/plugin.json` and in `.claude-plugin/marketplace.json` on every change after a version is published.
 
 Workflows live at the repo root, outside the plugin folders. The directory scans each plugin folder, and its policy check flags install-then-run steps as download-and-execute.
