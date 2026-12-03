@@ -1,11 +1,11 @@
 ---
 name: hypd-get-started
-description: Help someone new to Search Console by HYPD AI connect a property and ask a first question. Use when the user has just installed the plugin, asks how to get started, or has no Search Console property connected yet. A concrete Search Console question goes straight to that task instead.
+description: Help someone new to HYPD for Google Search Console connect a property and ask a first question. Use when the user has just installed the plugin, asks how to get started, or has no Search Console property connected yet. A concrete Search Console question goes straight to that task instead.
 ---
 
-# Get started with Search Console by HYPD AI
+# Get started with HYPD for Google Search Console
 
-Search Console by HYPD AI reads the user's connected Google Search Console properties: clicks, impressions, CTR and average position by query and page, period comparisons, URL index status and sitemaps. It is read-only.
+HYPD for Google Search Console reads the user's connected Google Search Console properties: clicks, impressions, CTR and average position by query and page, period comparisons, URL index status and sitemaps. It is read-only.
 
 ## Show the steps
 

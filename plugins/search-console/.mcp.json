@@ -2,7 +2,7 @@
   "mcpServers": {
     "hypd-search-console": {
       "type": "http",
-      "url": "https://searchconsole.hypd.ai/mcp"
+      "url": "https://searchconsole.hypd.ai/mcp/claude"
     }
   }
 }

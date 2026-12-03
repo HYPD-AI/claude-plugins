@@ -6,7 +6,7 @@ description: Find quick SEO wins in Search Console, such as queries ranking just
 # Find ranking opportunities
 
 1. Call `gsc_list_sites` and copy the exact `site_url`.
-2. Call `gsc_query_search_analytics` for the last 28 finalized days with `dimensions: ["query"]` and a high `row_limit`. Page with `start_row` if `truncated` is true.
+2. Call `gsc_query_search_analytics` for the last 28 finalized days with `dimensions: ["query"]` and `row_limit: 500`. Page with `start_row` if `truncated` is true, for at most 3 pages. If rows remain after the third page, tell the user and offer to narrow by page, country or device instead of paging on.
 3. Sort the rows into two lists:
    - **Striking distance**: average position between about 8 and 20 with meaningful impressions. Moving these onto page one or into the top 3 gains the most clicks.
    - **Low CTR**: position in the top 5 with a CTR well below the site's own CTR at that position. The title or description is likely weak, or a SERP feature takes the clicks.
