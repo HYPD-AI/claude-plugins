@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hypd-google-analytics": {
+      "type": "http",
+      "url": "https://googleanalytics.hypd.ai/mcp/claude"
+    }
+  }
+}

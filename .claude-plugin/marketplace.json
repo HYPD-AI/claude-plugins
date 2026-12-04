@@ -28,6 +28,16 @@
       "category": "marketing",
       "homepage": "https://www.hypd.ai",
       "license": "MIT"
+    },
+    {
+      "name": "hypd-google-analytics",
+      "source": "./plugins/google-analytics",
+      "version": "1.0.0",
+      "displayName": "GA4 Reports by HYPD for Google Analytics",
+      "description": "Web analytics on your Google Analytics 4 data in plain language: GA4 traffic reports, traffic drops and spikes, tracking health checks, campaign and channel performance, landing pages, e-commerce products, funnels and realtime checks. Read-only.",
+      "category": "marketing",
+      "homepage": "https://www.hypd.ai",
+      "license": "MIT"
     }
   ]
 }

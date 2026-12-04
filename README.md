@@ -6,6 +6,7 @@ Plugins that let Claude analyze your marketing data through HYPD's MCP servers. 
 | --- | --- | --- |
 | SEO Reports by HYPD for Google Search Console | `plugins/search-console` | `searchconsole.hypd.ai/mcp/claude` |
 | Keyword Research by HYPD AI | `plugins/keyword-research` | `keywordresearch.hypd.ai/mcp` |
+| GA4 Reports by HYPD for Google Analytics | `plugins/google-analytics` | `googleanalytics.hypd.ai/mcp/claude` |
 
 ## Install
 
@@ -20,7 +21,7 @@ In Claude Code:
 
 ## Releasing
 
-Develop on `main`. The directory tracks one branch per plugin, `release/search-console` and `release/keyword-research`, not `main`. To release, fast-forward the plugin's release branch to a commit on `main`. The directory scans the new commit, and an Anthropic reviewer publishes each version.
+Develop on `main`. The directory tracks one branch per plugin, `release/search-console`, `release/keyword-research` and `release/google-analytics`, not `main`. To release, fast-forward the plugin's release branch to a commit on `main`. The directory scans the new commit, and an Anthropic reviewer publishes each version.
 
 Raise `version` in the plugin's `.claude-plugin/plugin.json` and in `.claude-plugin/marketplace.json` on every change after a version is published.
 
