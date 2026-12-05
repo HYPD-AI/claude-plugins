@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hypd-google-tag-manager": {
+      "type": "http",
+      "url": "https://tagmanager.hypd.ai/mcp/claude"
+    }
+  }
+}
