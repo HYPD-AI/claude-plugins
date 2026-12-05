@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "hypd-google-tag-manager",
+  "displayName": "GTM Audits by HYPD for Google Tag Manager",
+  "version": "1.0.0",
+  "description": "Audit and change your Google Tag Manager containers in plain language: GTM container audits, tag troubleshooting, conversion tracking checks, release reviews, server-side container audits, and tag, trigger and variable changes you approve before they are written. HYPD never deletes anything, and only a version you publish reaches your site.",
+  "author": {
+    "name": "HYPD AI",
+    "email": "contact@hypd.ai",
+    "url": "https://www.hypd.ai"
+  },
+  "homepage": "https://www.hypd.ai",
+  "documentationUrl": "https://feedback.hypd.ai/en/help/articles/3176691-google-tag-manager-connector",
+  "supportUrl": "mailto:contact@hypd.ai",
+  "privacyPolicyUrl": "https://www.hypd.ai/privacy",
+  "termsOfServiceUrl": "https://www.hypd.ai/terms",
+  "repository": "https://github.com/HYPD-AI/claude-plugins",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "google tag manager",
+    "gtm",
+    "tag manager",
+    "gtm audit",
+    "tracking audit",
+    "conversion tracking",
+    "tags and triggers",
+    "server-side tagging",
+    "sgtm",
+    "data layer",
+    "ga4 event tag"
+  ]
+}

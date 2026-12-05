@@ -38,6 +38,16 @@
       "category": "marketing",
       "homepage": "https://www.hypd.ai",
       "license": "MIT"
+    },
+    {
+      "name": "hypd-google-tag-manager",
+      "source": "./plugins/google-tag-manager",
+      "version": "1.0.0",
+      "displayName": "GTM Audits by HYPD for Google Tag Manager",
+      "description": "Audit and change your Google Tag Manager containers in plain language: GTM container audits, tag troubleshooting, conversion tracking checks, release reviews, server-side container audits, and tag changes you approve before they are written.",
+      "category": "marketing",
+      "homepage": "https://www.hypd.ai",
+      "license": "MIT"
     }
   ]
 }
