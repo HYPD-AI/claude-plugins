@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hypd-google-ads": {
+      "type": "http",
+      "url": "https://googleads.hypd.ai/mcp/claude"
+    }
+  }
+}
