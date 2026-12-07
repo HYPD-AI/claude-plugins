@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hypd-meta-ads": {
+      "type": "http",
+      "url": "https://facebookads.hypd.ai/mcp/claude"
+    }
+  }
+}
