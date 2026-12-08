@@ -21,6 +21,6 @@ In Claude Code: `/plugin install hypd-keyword-research --marketplace HYPD-AI/cla
 
 ## Data
 
-The plugin's skills are instructions only. Lookups run through HYPD's MCP server at `keywordresearch.hypd.ai`, which uses Google Keyword Planner when your Google Ads account is connected and DataForSEO otherwise. Fresh lookups count against your HYPD lookup allowance; re-reading a stored result is free for 24 hours. HYPD is read-only: it never creates or changes campaigns, bids or budgets. See the [privacy policy](https://www.hypd.ai/privacy).
+The plugin's skills are instructions only. Lookups run through HYPD's MCP server at `keywordresearch.hypd.ai`, which uses Google Keyword Planner when your Google Ads account is connected and third-party market data otherwise. Fresh lookups count against your HYPD lookup allowance; re-reading a stored result is free for 24 hours. HYPD is read-only: it never creates or changes campaigns, bids or budgets. See the [privacy policy](https://www.hypd.ai/privacy).
 
 HYPD AI is an independent product and is not affiliated with or endorsed by Google. Google Ads and Keyword Planner are trademarks of Google LLC.
