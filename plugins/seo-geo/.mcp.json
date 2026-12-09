@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hypd-seo-geo": {
+      "type": "http",
+      "url": "https://seo.hypd.ai/mcp/claude"
+    }
+  }
+}
