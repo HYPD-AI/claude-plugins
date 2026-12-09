@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "hypd-seo-geo",
+  "displayName": "SEO & GEO by HYPD: AI Visibility, Keywords, Competitors & Page Audits",
+  "version": "1.0.0",
+  "description": "SEO and GEO in plain language: AI visibility checks in AI answers and Google's AI Overviews, organic traffic drops from your Search Console and GA4 data, keyword research with difficulty and intent, SERP analysis, competitor keyword gaps, backlink checks, content briefs, indexing checks and page audits with Core Web Vitals. Read-only: HYPD never changes your site, your Search Console property or your GA4 property.",
+  "author": {
+    "name": "HYPD AI",
+    "email": "contact@hypd.ai",
+    "url": "https://www.hypd.ai"
+  },
+  "homepage": "https://www.hypd.ai",
+  "documentationUrl": "https://feedback.hypd.ai/en/help/articles/5439815-marketing-intelligence-tools-what-they-do-and-how-to-use",
+  "supportUrl": "mailto:contact@hypd.ai",
+  "privacyPolicyUrl": "https://www.hypd.ai/privacy",
+  "termsOfServiceUrl": "https://www.hypd.ai/terms",
+  "repository": "https://github.com/HYPD-AI/claude-plugins",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "seo",
+    "geo",
+    "aeo",
+    "ai visibility",
+    "llm visibility",
+    "ai overviews",
+    "keyword research",
+    "serp analysis",
+    "competitor analysis",
+    "backlinks",
+    "seo audit",
+    "content brief",
+    "core web vitals",
+    "search console"
+  ]
+}
