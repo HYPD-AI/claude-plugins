@@ -20,7 +20,7 @@ description: Find out why organic traffic from Google dropped, using Search Cons
    - Impressions stable and CTR down means the result gets fewer clicks at the same rank.
 6. For each of the top losing pages call `seo_gsc_inspect_url`. A `coverageState` other than indexed, a `googleCanonical` that differs from `userCanonical`, or a failed `pageFetchState` explains a drop on its own.
 7. For pages with stable rank and falling CTR, call `seo_gsc_page_query_breakdown` with `page` for its main queries, then `seo_serp_results` on the top one or two with `item_types: ["organic", "ai_overview", "featured_snippet", "people_also_ask"]` and `cited_domain`. An AI Overview, a featured snippet or a new competitor above the page explains lost clicks. Each `seo_serp_results` call uses the research allowance, so keep it to the queries that matter.
-8. With GA4 connected, `seo_ga4_list_properties` gives the `property_id`. `seo_ga4_landing_pages` with a filter on `sessionDefaultChannelGroup` equal to "Organic Search" shows whether the lost sessions converted.
+8. With GA4 connected, `seo_ga4_list_properties` lists each property under `property` (`properties/<digits>`), which the GA4 tools take as `property_id`. `seo_ga4_landing_pages` with a filter on `sessionDefaultChannelGroup` equal to "Organic Search" shows whether the lost sessions converted.
 
 ## Report
 
