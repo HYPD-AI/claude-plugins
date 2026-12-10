@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "hypd-seo-geo",
   "displayName": "SEO & GEO by HYPD: AI Visibility, Keywords, Competitors & Page Audits",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "SEO and GEO in plain language: AI visibility checks in AI answers and Google's AI Overviews, organic traffic drops from your Search Console and GA4 data, keyword research with difficulty and intent, SERP analysis, competitor keyword gaps, backlink checks, content briefs, indexing checks and page audits with Core Web Vitals. Read-only: HYPD never changes your site, your Search Console property or your GA4 property.",
   "author": {
     "name": "HYPD AI",

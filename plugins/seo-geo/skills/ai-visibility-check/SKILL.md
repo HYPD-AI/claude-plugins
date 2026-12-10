@@ -13,7 +13,7 @@ description: Check whether a brand is named in AI answers and cited in Google's 
    - `your_brand.domain_cited` says whether one of the cited pages is on the brand's site.
    - `brands` has the same for each competitor.
    - `summary.cited_domains` lists the sites the answer drew on.
-5. For the matching Google searches call `seo_serp_results` with `item_types: ["ai_overview"]`, `cited_domain` set to the domain, and `country` and `language` by name, such as "United States" and "English". `ai_overview.present` says whether Google shows an AI Overview, and `ai_overview.cites_domain` whether the site is among its sources. When `ai_overview.references` is empty, Google returned the text without its sources, and `cites_domain` can't confirm either way. Say so.
+5. For the matching Google searches call `seo_serp_results` with `item_types: ["ai_overview"]`, `cited_domain` set to the domain, and `country` and `language` by name, such as "United States" and "English". `ai_overview.present` says whether Google shows an AI Overview, and `ai_overview.cites_domain` whether the site is among its sources. `cites_domain` is left out when no source matches and some sources in `ai_overview.references` have no `domain`. Each source still has its `source` name and `title`, so compare those with the brand, and report the result as unconfirmed. When `ai_overview.references` is empty, Google returned the text without its sources, and `cites_domain` can't confirm either way. Say so.
 6. To see how stable a mention is, repeat a question with `runs: 3`. The summary then counts mentions and citations across the runs.
 
 ## Report

@@ -72,7 +72,7 @@
     {
       "name": "hypd-seo-geo",
       "source": "./plugins/seo-geo",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "displayName": "SEO & GEO by HYPD: AI Visibility, Keywords, Competitors & Page Audits",
       "description": "SEO and GEO in plain language: AI visibility checks in AI answers and Google's AI Overviews, organic traffic drops from your Search Console and GA4 data, keyword research with difficulty and intent, SERP analysis, competitor keyword gaps, backlink checks, content briefs, indexing checks and page audits with Core Web Vitals. Read-only.",
       "category": "marketing",
