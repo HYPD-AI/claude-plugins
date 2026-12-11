@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "hypd-meta-ads",
   "displayName": "Meta Ads Audit & Management by HYPD for Facebook & Instagram Ads",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Audit and manage your Meta ad accounts on Facebook and Instagram in plain language: Meta Ads audits, weekly and monthly performance reports, performance drops, creative analysis and creative fatigue, audience and placement breakdowns, pixel and conversion tracking checks, and status, budget, bid, targeting, audience, ad and campaign changes. Every change waits for your approval, and HYPD logs each applied change so most can be undone from chat.",
   "author": {
     "name": "HYPD AI",
