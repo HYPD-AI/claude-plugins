@@ -48,7 +48,7 @@ description: Check conversion tracking in a Google Ads Account. Lists the conver
 
 A table of the actions with name, source, category, counts for bidding or not, counting, and conversions in 30 days. Then the findings, each with the action's name. Say which actions the Account's `conversions` number is made of.
 
-Say what this check can't see. The tools read the Account's configuration and what Google recorded. They can't see the website, whether the tag is installed, or whether it fires on the right page. Tag Assistant and the Tag Manager container answer that.
+Say what this check can't see. The tools read the Account's configuration and what Google recorded. They can't see the website, whether the tag is on the site, or whether it fires on the right page. Tag Assistant and the Tag Manager container answer that.
 
 ## A new conversion action
 

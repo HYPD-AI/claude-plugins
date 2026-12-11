@@ -2,16 +2,15 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "hypd-google-ads",
   "displayName": "Google Ads Audit & Management by HYPD",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Audit and manage your Google Ads Accounts in plain language: Google Ads audits, wasted spend and search terms, performance reports, performance drops, conversion tracking checks, Performance Max and Shopping reviews, and keyword, negative keyword, budget, bid, ad and campaign changes. Every change waits for your approval, and HYPD logs each applied change so most can be undone from chat.",
   "author": {
     "name": "HYPD AI",
-    "email": "contact@hypd.ai",
     "url": "https://www.hypd.ai"
   },
   "homepage": "https://www.hypd.ai",
   "documentationUrl": "https://feedback.hypd.ai/en/help/articles/3765559-google-ads-connector",
-  "supportUrl": "mailto:contact@hypd.ai",
+  "supportUrl": "https://feedback.hypd.ai/en/help",
   "privacyPolicyUrl": "https://www.hypd.ai/privacy",
   "termsOfServiceUrl": "https://www.hypd.ai/terms",
   "repository": "https://github.com/HYPD-AI/claude-plugins",
