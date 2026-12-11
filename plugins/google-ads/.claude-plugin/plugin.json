@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "hypd-google-ads",
   "displayName": "Google Ads Audit & Management by HYPD",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Audit and manage your Google Ads Accounts in plain language: Google Ads audits, wasted spend and search terms, performance reports, performance drops, conversion tracking checks, Performance Max and Shopping reviews, and keyword, negative keyword, budget, bid, ad and campaign changes. Every change waits for your approval, and HYPD logs each applied change so most can be undone from chat.",
   "author": {
     "name": "HYPD AI",
