@@ -43,7 +43,7 @@ A copy lands paused, so nothing spends until the user enables it. Enabling is it
 
 ## Writing the copy
 
-Write for the user's offer and audience, not from a template. Ask for what the tools can't know: the offer, the audience, the tone, claims that need proof. `fb_get_policy` has Meta's advertising policies with their links, for claims about health, money, housing or jobs. Give two or three variants when the user wants to test, and say that each variant is its own ad.
+Write for the user's offer and audience, not from a template. Ask for what the tools can't know: the offer, the audience, the tone, claims that need proof. For claims about health, money, housing or jobs, `fb_get_policy` looks up what Meta's advertising policies say. Give two or three variants when the user wants to test, and say that each variant is its own ad.
 
 ## When a draft is refused
 
