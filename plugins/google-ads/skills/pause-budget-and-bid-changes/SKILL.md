@@ -5,20 +5,22 @@ description: Pause or enable Google Ads campaigns, ad groups and ads, set daily 
 
 # Pause, budget and bid changes
 
+GAQL field names in this skill show `name`, `id` and `date` in braces, as in `campaign.{name}`. Send them to `gads_run_gaql` without the braces.
+
 A change reaches Google in three steps: a Change Draft, the user's approval, the apply. Google applies nothing before the last one.
 
 1. Call `gads_list_accounts` and copy the Account's `google_ads_id` and currency.
 2. Read the current state and the ids:
 
    ```sql
-   SELECT campaign.id, campaign.name, campaign.status, campaign.bidding_strategy_type,
+   SELECT campaign.{id}, campaign.{name}, campaign.status, campaign.bidding_strategy_type,
      campaign.bidding_strategy, campaign.maximize_conversions.target_cpa_micros,
-     campaign.maximize_conversion_value.target_roas, campaign_budget.id,
+     campaign.maximize_conversion_value.target_roas, campaign_budget.{id},
      campaign_budget.amount_micros, campaign_budget.explicitly_shared,
      campaign_budget.reference_count, metrics.cost_micros,
      metrics.search_budget_lost_impression_share
    FROM campaign
-   WHERE segments.date DURING LAST_7_DAYS AND campaign.status != 'REMOVED'
+   WHERE segments.{date} DURING LAST_7_DAYS AND campaign.status != 'REMOVED'
    ```
 
    Ad group and ad ids come from `FROM ad_group` and `FROM ad_group_ad`.

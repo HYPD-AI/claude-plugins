@@ -5,11 +5,13 @@ description: Check conversion tracking in a Google Ads Account. Lists the conver
 
 # Conversion tracking check
 
+GAQL field names in this skill show `name`, `id` and `date` in braces, as in `campaign.{name}`. Send them to `gads_run_gaql` without the braces.
+
 1. Call `gads_list_accounts` and copy the Account's `google_ads_id`. If several Accounts match, ask which one.
 2. List the conversion actions:
 
    ```sql
-   SELECT conversion_action.id, conversion_action.name, conversion_action.status,
+   SELECT conversion_action.{id}, conversion_action.{name}, conversion_action.status,
      conversion_action.type, conversion_action.category, conversion_action.primary_for_goal,
      conversion_action.counting_type, conversion_action.include_in_conversions_metric,
      conversion_action.attribution_model_settings.attribution_model,
@@ -21,9 +23,9 @@ description: Check conversion tracking in a Google Ads Account. Lists the conver
 3. See which actions recorded anything, per campaign:
 
    ```sql
-   SELECT campaign.name, segments.conversion_action_name, metrics.conversions,
+   SELECT campaign.{name}, segments.conversion_action_name, metrics.conversions,
      metrics.all_conversions, metrics.conversions_value
-   FROM campaign WHERE segments.date DURING LAST_30_DAYS
+   FROM campaign WHERE segments.{date} DURING LAST_30_DAYS
    ```
 
 4. Read the Account's goals:

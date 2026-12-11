@@ -5,51 +5,53 @@ description: Review Performance Max campaigns in Google Ads. Reads asset groups,
 
 # Performance Max review
 
+GAQL field names in this skill show `name`, `id` and `date` in braces, as in `campaign.{name}`. Send them to `gads_run_gaql` without the braces.
+
 1. Call `gads_list_accounts` and copy the Account's `google_ads_id`. If several Accounts match, ask which one.
 2. Campaign totals come from `gads_get_report` with `report_type: "campaign"`. Performance Max campaigns have `campaign.advertising_channel_type = 'PERFORMANCE_MAX'` in a `gads_run_gaql` query.
 3. Asset groups with their numbers:
 
    ```sql
-   SELECT campaign.name, asset_group.id, asset_group.name, asset_group.status,
+   SELECT campaign.{name}, asset_group.{id}, asset_group.{name}, asset_group.status,
      asset_group.ad_strength, asset_group.final_urls, metrics.cost_micros,
      metrics.impressions, metrics.clicks, metrics.conversions, metrics.conversions_value
-   FROM asset_group WHERE segments.date DURING LAST_30_DAYS
+   FROM asset_group WHERE segments.{date} DURING LAST_30_DAYS
    ```
 
    An Account with many paused asset groups returns many rows. Add `AND asset_group.status = 'ENABLED'` to see what serves.
 4. The assets of one asset group:
 
    ```sql
-   SELECT asset_group.name, asset_group_asset.field_type, asset_group_asset.status,
-     asset_group_asset.primary_status, asset.id, asset.type, asset.text_asset.text
+   SELECT asset_group.{name}, asset_group_asset.field_type, asset_group_asset.status,
+     asset_group_asset.primary_status, asset.{id}, asset.type, asset.text_asset.text
    FROM asset_group_asset
-   WHERE asset_group.id = 123 AND asset_group_asset.status != 'REMOVED'
+   WHERE asset_group.{id} = 123 AND asset_group_asset.status != 'REMOVED'
    ```
 
    Numbers per asset come from the same resource with a date filter:
 
    ```sql
-   SELECT asset_group.name, asset_group_asset.field_type, asset.id, metrics.impressions,
+   SELECT asset_group.{name}, asset_group_asset.field_type, asset.{id}, metrics.impressions,
      metrics.clicks, metrics.cost_micros, metrics.conversions
    FROM asset_group_asset
-   WHERE asset_group.id = 123 AND segments.date DURING LAST_30_DAYS
+   WHERE asset_group.{id} = 123 AND segments.{date} DURING LAST_30_DAYS
    ```
 
 5. Search themes and audience signals:
 
    ```sql
-   SELECT asset_group.id, asset_group_signal.search_theme.text,
+   SELECT asset_group.{id}, asset_group_signal.search_theme.text,
      asset_group_signal.audience.audience
-   FROM asset_group_signal WHERE asset_group.id = 123
+   FROM asset_group_signal WHERE asset_group.{id} = 123
    ```
 
 6. Search terms the campaign matched:
 
    ```sql
-   SELECT campaign.name, campaign_search_term_view.search_term, metrics.cost_micros,
+   SELECT campaign.{name}, campaign_search_term_view.search_term, metrics.cost_micros,
      metrics.clicks, metrics.conversions
    FROM campaign_search_term_view
-   WHERE segments.date DURING LAST_30_DAYS
+   WHERE segments.{date} DURING LAST_30_DAYS
      AND campaign.advertising_channel_type = 'PERFORMANCE_MAX'
    ORDER BY metrics.cost_micros DESC LIMIT 200
    ```
@@ -57,10 +59,10 @@ description: Review Performance Max campaigns in Google Ads. Reads asset groups,
 7. Where the campaign served, by network:
 
    ```sql
-   SELECT campaign.name, segments.ad_network_type, metrics.cost_micros, metrics.clicks,
+   SELECT campaign.{name}, segments.ad_network_type, metrics.cost_micros, metrics.clicks,
      metrics.conversions
    FROM campaign
-   WHERE segments.date DURING LAST_30_DAYS
+   WHERE segments.{date} DURING LAST_30_DAYS
      AND campaign.advertising_channel_type = 'PERFORMANCE_MAX'
    ```
 
@@ -80,7 +82,7 @@ A table of asset groups with status, ad strength, cost, conversions and cost per
 
 ## Change an asset group
 
-`gads_draft_asset_group_changes` records a Change Draft. `edit_asset_group`, by `asset_group.id`, changes only what it names: name, URLs, status, text, images, videos, search themes and audiences. Each text list is the whole new set, so send the headlines that stay together with the new ones. `create_asset_group` adds one to an existing Performance Max campaign, and it lands paused.
+`gads_draft_asset_group_changes` records a Change Draft. `edit_asset_group`, by `asset_group.{id}`, changes only what it names: name, URLs, status, text, images, videos, search themes and audiences. Each text list is the whole new set, so send the headlines that stay together with the new ones. `create_asset_group` adds one to an existing Performance Max campaign, and it lands paused.
 
 1. Read the asset group's current state with the queries above.
 2. Call the draft tool with a `reasoning` the user will read. Images and videos come from the Account's asset library by asset id.

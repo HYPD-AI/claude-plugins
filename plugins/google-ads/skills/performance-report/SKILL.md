@@ -5,6 +5,8 @@ description: Report Google Ads performance for a week, a month or any date range
 
 # Performance report
 
+GAQL field names in this skill show `name`, `id` and `date` in braces, as in `campaign.{name}`. Send them to `gads_run_gaql` without the braces.
+
 1. Call `gads_list_accounts` and copy the Account's `google_ads_id`, currency and time zone. If several Accounts match, ask which one.
 2. Pick the window. `date_range` takes Google's presets, such as `LAST_7_DAYS`, `LAST_30_DAYS`, `LAST_MONTH` or `LAST_WEEK_MON_SUN`. Any other window takes `start_date` and `end_date` together, both included.
 3. Call `gads_get_report`. `report_type` picks the level: `customer` for the whole Account, `campaign`, `ad_group_ad`, `keyword`, `search_term` or `bidding_strategy`. Each row totals the window, highest cost first.
@@ -13,9 +15,9 @@ description: Report Google Ads performance for a week, a month or any date range
 6. For a daily trend or a split the report lacks, use `gads_run_gaql`:
 
    ```sql
-   SELECT segments.date, campaign.name, metrics.cost_micros, metrics.impressions,
+   SELECT segments.{date}, campaign.{name}, metrics.cost_micros, metrics.impressions,
      metrics.clicks, metrics.conversions, metrics.conversions_value
-   FROM campaign WHERE segments.date DURING LAST_30_DAYS ORDER BY segments.date
+   FROM campaign WHERE segments.{date} DURING LAST_30_DAYS ORDER BY segments.{date}
    ```
 
    `segments.device` splits by device and `segments.conversion_action_name` by conversion action. Ad group rows come from `FROM ad_group`.
