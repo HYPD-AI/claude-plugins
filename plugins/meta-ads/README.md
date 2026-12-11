@@ -18,10 +18,10 @@ Audit and manage your Meta ad accounts in plain language with Claude. Connect an
 
 ## Use it
 
-In Claude Code: `/plugin marketplace add HYPD-AI/claude-plugins`, then `/plugin install hypd-meta-ads@hypd`. In claude.ai, Cowork or the desktop app, add it from **Plugins**.
+Add it from **Plugins** in Claude.
 
-1. Install the plugin, then connect **HYPD for Meta Ads, Facebook Ads & Instagram Ads** from the plugin's **Connectors** tab and sign in with your HYPD account.
-2. Sign in with Facebook and select the ad accounts Claude may see.
+1. Add the plugin, then connect **HYPD for Meta Ads, Facebook Ads & Instagram Ads** from the plugin's **Connectors** tab and sign in with your HYPD account.
+2. Link your Meta account and select the ad accounts Claude may see.
 3. Ask, for example: "Audit my Meta ad account", "Which ads show creative fatigue?" or "Raise the daily budget of my best campaign by 20%".
 
 ## Changes
@@ -36,6 +36,6 @@ The only objects a change deletes are custom audiences and custom conversions. A
 
 ## Data
 
-The plugin's skills are instructions only. Your Meta Ads data is read and written through HYPD's MCP server at `facebookads.hypd.ai`, using the access you grant when you connect. Meta's change log names the people who made changes in the ad account. See the [privacy policy](https://www.hypd.ai/privacy).
+The plugin's skills are instructions only. Your Meta Ads data is read and written through HYPD's MCP server, using the access you grant when you connect. Meta's change log names the people who made changes in the ad account. The plugin's listing links HYPD's privacy policy.
 
 HYPD AI is an independent product and is not affiliated with or endorsed by Meta. Meta, Facebook and Instagram are trademarks of Meta Platforms, Inc.
