@@ -9,11 +9,11 @@ description: Check whether a brand is named in AI answers and cited in Google's 
 2. Write two or three questions a buyer would ask an AI assistant, in the buyer's language, such as "What is the best project management tool for a small team?". A question that names the brand tests nothing.
 3. For each question call `seo_ai_visibility` with `prompt`, `country` as a two-letter code such as "US", `brand`, `domain` and the competitors in `brands`. One question per call, at most 6 calls a minute. Each call is slow and uses the user's research allowance.
 4. Read each result:
-   - `your_brand.mentioned` and `your_brand.position` say whether the answer names the brand and in which order among the brands checked.
-   - `your_brand.domain_cited` says whether one of the cited pages is on the brand's site.
+   - Under `your_brand`, `mentioned` and `position` say whether the answer names the brand and in which order among the brands checked.
+   - Under `your_brand`, `domain_cited` says whether one of the cited pages is on the brand's site.
    - `brands` has the same for each competitor.
-   - `summary.cited_domains` lists the sites the answer drew on.
-5. For the matching Google searches call `seo_serp_results` with `item_types: ["ai_overview"]`, `cited_domain` set to the domain, and `country` and `language` by name, such as "United States" and "English". `ai_overview.present` says whether Google shows an AI Overview, and `ai_overview.cites_domain` whether the site is among its sources. When `ai_overview.references` is empty, Google returned the text without its sources, and `cites_domain` can't confirm either way. Say so.
+   - `cited_domains` in `summary` lists the sites the answer drew on.
+5. For the matching Google searches call `seo_serp_results` with `item_types: ["ai_overview"]`, `cited_domain` set to the domain, and `country` and `language` by name, such as "United States" and "English". Under `ai_overview`, `present` says whether Google shows an AI Overview, and `cites_domain` whether the site is among its sources. When its `references` is empty, Google returned the text without its sources, and `cites_domain` can't confirm either way. Say so.
 6. To see how stable a mention is, repeat a question with `runs: 3`. The summary then counts mentions and citations across the runs.
 
 ## Report

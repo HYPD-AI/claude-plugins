@@ -10,13 +10,13 @@ description: Check whether a page is indexed by Google and why not, using Search
 3. Read `indexStatusResult` in this order:
    - `coverageState`. "Submitted and indexed" means the problem, if any, is ranking. Check the page's queries with `seo_gsc_page_query_breakdown`.
    - `googleCanonical` against `userCanonical`. When they differ, Google treats the page as a duplicate of the one it chose.
-   - `robotsTxtState` and `pageFetchState`. A robots.txt block, a server error, a redirect or a soft 404 each stop indexing.
+   - `robotsTxtState` and `pageFetchState`. A block in the robots file, a server error, a redirect or a soft 404 each stop indexing.
    - `indexingState`. A noindex tag or header keeps the page out, on purpose or by mistake.
    - `lastCrawlTime`. A page Google hasn't crawled for months gets little crawl attention.
 
    "Crawled - currently not indexed" usually points to thin or duplicate content. "Discovered - currently not indexed" points to weak internal links or crawl budget.
-4. Call `seo_gsc_list_sitemaps`. Each sitemap has `lastDownloaded`, `errors` and `warnings`. HYPD can't read the URLs inside a sitemap, so it can't confirm that one lists the page.
-5. When Google's verdict and the user's expectation disagree, call `seo_page_audit` with the URL. It shows the live `status_code`, `meta.canonical` and whether the page redirects, which is what Google will see on its next crawl.
+4. Call `seo_gsc_list_sitemaps`. Each sitemap has the time Google last read it, `errors` and `warnings`. HYPD can't read the URLs inside a sitemap, so it can't confirm that one lists the page.
+5. When Google's verdict and the user's expectation disagree, call `seo_page_audit` with the URL. It shows the live `status_code`, `canonical` under `meta` and whether the page redirects, which is what Google will see on its next crawl.
 
 ## Answer
 

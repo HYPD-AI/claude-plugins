@@ -9,7 +9,7 @@ description: Write an SEO content brief for a keyword from its difficulty, inten
 2. Call `seo_keyword_overview` with the keyword. `keyword_difficulty`, `intent` and `search_volume` set the bar and the page type.
 3. Collect secondary keywords: `seo_related_keywords` for adjacent terms and `seo_keyword_suggestions` for longer searches that contain the keyword. Keep the ones one page can cover.
 4. Call `seo_serp_results` with `item_types: ["organic", "people_also_ask", "ai_overview"]`. Note the kind of pages that rank, the People Also Ask questions, and what the AI Overview answers.
-5. Call `seo_page_outline` on two or three of the ranking pages. Each call takes one full URL and returns the headings with the text under them, plus `summary.word_count`. A results row without `url` names only the domain. Ask the user for those page addresses, or outline fewer pages, and don't guess a URL.
+5. Call `seo_page_outline` on two or three of the ranking pages. Each call takes one full URL and returns the headings with the text under them, plus `word_count` in `summary`. A results row without `url` names only the domain. Ask the user for those page addresses, or outline fewer pages, and don't guess a URL.
 6. When the user has a page for the keyword, call `seo_page_outline` on it too and compare: sections the ranking pages share and the user's page lacks, and questions it leaves open. On the user's own site, `seo_gsc_page_query_breakdown` with `page` shows the queries the page already gets.
 
 ## The brief

@@ -1,6 +1,6 @@
 ---
 name: hypd-get-started
-description: Help someone new to HYPD for SEO & GEO connect Search Console and ask a first question. Use when the user has just installed the plugin, asks how to get started or what it can do, or has no Search Console property connected yet. A concrete SEO question goes straight to that task instead.
+description: Help someone new to HYPD for SEO & GEO connect Search Console and ask a first question. Use when the user has just added the plugin, asks how to get started or what it can do, or has no Search Console property connected yet. A concrete SEO question goes straight to that task instead.
 ---
 
 # Get started with HYPD for SEO & GEO

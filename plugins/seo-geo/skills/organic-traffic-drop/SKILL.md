@@ -5,7 +5,7 @@ description: Find out why organic traffic from Google dropped, using Search Cons
 
 # Diagnose an organic traffic drop
 
-1. Call `seo_gsc_list_sites` and copy the exact `siteUrl`. `sc-domain:example.com` and `https://example.com/` are different properties. An empty list means Search Console isn't connected. Use the `hypd-get-started` skill.
+1. Call `seo_gsc_list_sites` and copy the exact `siteUrl`. A domain property, which starts with `sc-domain:`, and a URL-prefix property for the same site are different properties. An empty list means Search Console isn't connected. Use the `hypd-get-started` skill.
 2. Pin the drop. Ask for the date the user noticed it, or call `seo_gsc_query_search_analytics` with `dimensions: ["date"]` over the last 90 days and find where clicks fell.
 3. Call `seo_gsc_compare_periods` for a window after the drop. The previous period defaults to the equal window before it. Rows come per page, each with `current`, `previous` and `delta`.
 4. Decide whether the drop is broad or concentrated:
