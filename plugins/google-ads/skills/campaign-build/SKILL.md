@@ -5,6 +5,8 @@ description: Build a new Google Ads Search or Performance Max campaign with budg
 
 # Campaign build
 
+GAQL field names in this skill show `name`, `id` and `date` in braces, as in `campaign.{name}`. Send them to `gads_run_gaql` without the braces.
+
 `gads_draft_campaign_build` records a Change Draft for a whole campaign. It reaches Google in three steps: the draft, the user's approval, the apply. The campaign lands paused with everything in it enabled, so enabling the campaign starts it.
 
 ## Ask before drafting
@@ -24,24 +26,24 @@ These decide who sees the ads and what they cost. Ask the user for each one they
 2. Locations are `geo_target_constant` ids:
 
    ```sql
-   SELECT geo_target_constant.id, geo_target_constant.name, geo_target_constant.country_code,
+   SELECT geo_target_constant.{id}, geo_target_constant.{name}, geo_target_constant.country_code,
      geo_target_constant.target_type
    FROM geo_target_constant
-   WHERE geo_target_constant.name LIKE 'Berlin%' AND geo_target_constant.status = 'ENABLED'
+   WHERE geo_target_constant.{name} LIKE 'Berlin%' AND geo_target_constant.status = 'ENABLED'
    ```
 
    One name can match a city, a state and a place in another country. Show the matches and let the user pick.
 3. Languages are `language_constant` ids:
 
    ```sql
-   SELECT language_constant.id, language_constant.name, language_constant.code
+   SELECT language_constant.{id}, language_constant.{name}, language_constant.code
    FROM language_constant WHERE language_constant.code IN ('en', 'de')
    ```
 
 4. Performance Max takes images from the asset library by asset id:
 
    ```sql
-   SELECT asset.id, asset.name, asset.type, asset.image_asset.full_size.width_pixels,
+   SELECT asset.{id}, asset.{name}, asset.type, asset.image_asset.full_size.width_pixels,
      asset.image_asset.full_size.height_pixels
    FROM asset WHERE asset.type IN ('IMAGE', 'YOUTUBE_VIDEO')
    ```

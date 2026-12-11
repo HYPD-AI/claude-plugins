@@ -5,6 +5,8 @@ description: Review Shopping and product performance in Google Ads. Reads produc
 
 # Shopping performance
 
+GAQL field names in this skill show `name`, `id` and `date` in braces, as in `campaign.{name}`. Send them to `gads_run_gaql` without the braces.
+
 1. Call `gads_list_accounts` and copy the Account's `google_ads_id`. If several Accounts match, ask which one.
 2. Call `gads_list_merchant_center_links`. Shopping and Performance Max campaigns need an `active` link to serve products. `connected_in_hypd` says whether the user also connected that Merchant Center account to HYPD.
 3. Products with their numbers, from Shopping and from Performance Max campaigns with a feed:
@@ -14,15 +16,15 @@ description: Review Shopping and product performance in Google Ads. Reads produc
      metrics.cost_micros, metrics.impressions, metrics.clicks, metrics.conversions,
      metrics.conversions_value
    FROM shopping_performance_view
-   WHERE segments.date DURING LAST_30_DAYS
+   WHERE segments.{date} DURING LAST_30_DAYS
    ORDER BY metrics.cost_micros DESC LIMIT 200
    ```
 
-   No rows means no campaign served products in the window. Say so. Don't read it as zero sales. `segments.product_type_l1` and `segments.product_category_level1` group by type and category, and `campaign.name` splits by campaign.
+   No rows means no campaign served products in the window. Say so. Don't read it as zero sales. `segments.product_type_l1` and `segments.product_category_level1` group by type and category, and `campaign.{name}` splits by campaign.
 4. Which campaigns have a feed:
 
    ```sql
-   SELECT campaign.name, campaign.status, campaign.advertising_channel_type,
+   SELECT campaign.{name}, campaign.status, campaign.advertising_channel_type,
      campaign.shopping_setting.merchant_id, campaign.shopping_setting.feed_label
    FROM campaign
    WHERE campaign.advertising_channel_type IN ('SHOPPING', 'PERFORMANCE_MAX')
@@ -33,7 +35,7 @@ description: Review Shopping and product performance in Google Ads. Reads produc
 5. The product groups of a Shopping ad group:
 
    ```sql
-   SELECT campaign.name, ad_group.id, ad_group.name, ad_group_criterion.criterion_id,
+   SELECT campaign.{name}, ad_group.{id}, ad_group.{name}, ad_group_criterion.criterion_id,
      ad_group_criterion.listing_group.type, ad_group_criterion.cpc_bid_micros,
      ad_group_criterion.negative
    FROM ad_group_criterion WHERE ad_group_criterion.type = 'LISTING_GROUP'
@@ -53,8 +55,8 @@ description: Review Shopping and product performance in Google Ads. Reads produc
 
 Both tools record a Change Draft and take the whole new tree, not a single edit.
 
-- `gads_draft_product_group_changes` sets a Shopping ad group's product groups and their bids, by `ad_group.id`.
-- `gads_draft_listing_filter_changes` sets which products a Performance Max asset group serves, by `asset_group.id`. It has no bids. Without a feed on the campaign the draft refuses.
+- `gads_draft_product_group_changes` sets a Shopping ad group's product groups and their bids, by `ad_group.{id}`.
+- `gads_draft_listing_filter_changes` sets which products a Performance Max asset group serves, by `asset_group.{id}`. It has no bids. Without a feed on the campaign the draft refuses.
 
 A tree is a unit, or a subdivision whose children split on one dimension: brand, item id, product type, custom label or category. Exactly one child has no value and catches everything else.
 

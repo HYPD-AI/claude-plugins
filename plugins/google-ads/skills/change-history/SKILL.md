@@ -5,6 +5,8 @@ description: Show what was changed in a Google Ads Account and undo changes made
 
 # Change history
 
+GAQL field names in this skill show `name`, `id` and `date` in braces, as in `campaign.{name}`. Send them to `gads_run_gaql` without the braces.
+
 Two sources answer this, and they differ.
 
 - `gads_list_changes` has the Change Drafts made through HYPD: what was proposed, the reasoning, the user's approval in their own words, and what landed.
@@ -18,7 +20,7 @@ Two sources answer this, and they differ.
    ```sql
    SELECT change_event.change_date_time, change_event.user_email, change_event.client_type,
      change_event.change_resource_type, change_event.resource_change_operation,
-     change_event.changed_fields, campaign.name
+     change_event.changed_fields, campaign.{name}
    FROM change_event
    WHERE change_event.change_date_time DURING LAST_14_DAYS
    ORDER BY change_event.change_date_time DESC LIMIT 200

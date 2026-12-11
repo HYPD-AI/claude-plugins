@@ -5,21 +5,23 @@ description: Find why Google Ads results changed. Sizes a drop or spike in conve
 
 # Performance drop diagnosis
 
+GAQL field names in this skill show `name`, `id` and `date` in braces, as in `campaign.{name}`. Send them to `gads_run_gaql` without the braces.
+
 1. Call `gads_list_accounts` and copy the Account's `google_ads_id`. If several Accounts match, ask which one.
 2. Fix the two periods: the one with the problem and an equally long one before it. Ask when the user noticed the change if they did not say.
 3. Size it. Call `gads_get_report` with `report_type: "customer"` once per period, with `start_date` and `end_date`. State the change in the metric the user named, in absolute numbers and percent.
 4. Find the day it started:
 
    ```sql
-   SELECT segments.date, campaign.name, metrics.cost_micros, metrics.impressions,
+   SELECT segments.{date}, campaign.{name}, metrics.cost_micros, metrics.impressions,
      metrics.clicks, metrics.conversions, metrics.conversions_value
    FROM campaign
-   WHERE segments.date BETWEEN '2026-01-01' AND '2026-01-31'
-   ORDER BY segments.date
+   WHERE segments.{date} BETWEEN '2026-01-01' AND '2026-01-31'
+   ORDER BY segments.{date}
    ```
 
 5. Find where. Call `gads_get_report` with `report_type: "campaign"` for both periods and rank campaigns by their share of the change. Then split the campaigns that moved, with the same date filter:
-   - by device, `SELECT campaign.name, segments.device, metrics.cost_micros, metrics.clicks, metrics.conversions FROM campaign`
+   - by device, `SELECT campaign.{name}, segments.device, metrics.cost_micros, metrics.clicks, metrics.conversions FROM campaign`
    - by keyword and search term, with `report_type: "keyword"` and `report_type: "search_term"`
    - by conversion action, with `segments.conversion_action_name`. One action falling to zero points to tracking, not to the ads.
 6. Find what was changed around the start day. Google keeps 30 days:
@@ -27,7 +29,7 @@ description: Find why Google Ads results changed. Sizes a drop or spike in conve
    ```sql
    SELECT change_event.change_date_time, change_event.user_email, change_event.client_type,
      change_event.change_resource_type, change_event.resource_change_operation,
-     change_event.changed_fields, campaign.name
+     change_event.changed_fields, campaign.{name}
    FROM change_event
    WHERE change_event.change_date_time DURING LAST_14_DAYS
    ORDER BY change_event.change_date_time DESC LIMIT 200

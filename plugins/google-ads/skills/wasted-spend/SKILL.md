@@ -5,6 +5,8 @@ description: Find search terms and keywords in Google Ads that cost money withou
 
 # Wasted spend
 
+GAQL field names in this skill show `name`, `id` and `date` in braces, as in `campaign.{name}`. Send them to `gads_run_gaql` without the braces.
+
 1. Call `gads_list_accounts` and copy the Account's `google_ads_id`. If several Accounts match, ask which one.
 2. Pick the window. Default to the last 30 days. A shorter window has too few clicks per term to judge.
 3. Call `gads_get_report` with `report_type: "search_term"`, `additional_metrics: ["metrics.conversions", "metrics.conversions_value"]` and a `limit` of 500 or more. Without `additional_metrics` the report has clicks, cost and impressions only. Rows come highest cost first.
@@ -12,10 +14,10 @@ description: Find search terms and keywords in Google Ads that cost money withou
 5. Performance Max has its own search terms:
 
    ```sql
-   SELECT campaign.name, campaign_search_term_view.search_term, metrics.cost_micros,
+   SELECT campaign.{name}, campaign_search_term_view.search_term, metrics.cost_micros,
      metrics.clicks, metrics.conversions
    FROM campaign_search_term_view
-   WHERE segments.date DURING LAST_30_DAYS
+   WHERE segments.{date} DURING LAST_30_DAYS
      AND campaign.advertising_channel_type = 'PERFORMANCE_MAX'
    ORDER BY metrics.cost_micros DESC LIMIT 200
    ```
@@ -23,7 +25,7 @@ description: Find search terms and keywords in Google Ads that cost money withou
 6. Read the negatives already in place, so the list of proposals holds nothing that exists. Campaign negatives:
 
    ```sql
-   SELECT campaign.name, campaign_criterion.keyword.text, campaign_criterion.keyword.match_type
+   SELECT campaign.{name}, campaign_criterion.keyword.text, campaign_criterion.keyword.match_type
    FROM campaign_criterion
    WHERE campaign_criterion.type = 'KEYWORD' AND campaign_criterion.negative = TRUE
    ```
