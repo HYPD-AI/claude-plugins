@@ -62,7 +62,7 @@
     {
       "name": "hypd-meta-ads",
       "source": "./plugins/meta-ads",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "displayName": "Meta Ads Audit & Management by HYPD for Facebook & Instagram Ads",
       "description": "Audit and manage your Meta ad accounts on Facebook and Instagram in plain language: Meta Ads audits, performance reports, performance drops, creative analysis, audience and placement breakdowns, pixel and conversion tracking checks, and status, budget, bid, targeting, audience, ad and campaign changes you approve before they reach Meta.",
       "category": "marketing",
