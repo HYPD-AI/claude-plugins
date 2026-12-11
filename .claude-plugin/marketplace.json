@@ -52,7 +52,7 @@
     {
       "name": "hypd-google-ads",
       "source": "./plugins/google-ads",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "displayName": "Google Ads Audit & Management by HYPD",
       "description": "Audit and manage your Google Ads Accounts in plain language: Google Ads audits, wasted spend and search terms, performance reports, performance drops, conversion tracking checks, Performance Max and Shopping reviews, and keyword, budget, bid, ad and campaign changes you approve before they reach Google.",
       "category": "marketing",

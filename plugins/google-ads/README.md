@@ -19,9 +19,9 @@ Audit and manage your Google Ads Accounts in plain language with Claude. Connect
 
 ## Use it
 
-In Claude Code: `/plugin marketplace add HYPD-AI/claude-plugins`, then `/plugin install hypd-google-ads@hypd`. In claude.ai, Cowork or the desktop app, add it from **Plugins**.
+Add it from **Plugins** in Claude.
 
-1. Install the plugin, then connect **HYPD for Google Ads** from the plugin's **Connectors** tab and sign in with your HYPD account.
+1. Add the plugin, then connect **HYPD for Google Ads** from the plugin's **Connectors** tab and sign in with your HYPD account.
 2. Connect Google Ads in HYPD and select the Accounts Claude may see.
 3. Ask, for example: "Audit my Google Ads Account", "Which search terms cost money last month without a conversion?" or "Raise the daily budget of my best campaign by 20%".
 
@@ -35,6 +35,6 @@ HYPD logs every applied change, and most can be undone from chat. An undo pauses
 
 ## Data
 
-The plugin's skills are instructions only. Your Google Ads data is read and written through HYPD's MCP server at `googleads.hypd.ai`, using the access you grant when you connect. Google keeps change history for 30 days, so the tools can't see older changes. See the [privacy policy](https://www.hypd.ai/privacy).
+The plugin's skills are instructions only. Your Google Ads data is read and written through HYPD's MCP server, using the access you grant when you connect. Google keeps change history for 30 days, so the tools can't see older changes. The plugin's listing links HYPD's privacy policy.
 
 HYPD AI is an independent product and is not affiliated with or endorsed by Google. Google Ads is a trademark of Google LLC.

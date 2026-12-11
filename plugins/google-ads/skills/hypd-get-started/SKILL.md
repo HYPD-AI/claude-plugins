@@ -1,6 +1,6 @@
 ---
 name: hypd-get-started
-description: Help someone new to HYPD for Google Ads connect an Account and ask a first question. Use when the user has just installed the plugin, asks how to get started, or has no Google Ads Account connected yet. A concrete Google Ads question goes straight to that task instead.
+description: Help someone new to HYPD for Google Ads connect an Account and ask a first question. Use when the user has just added the plugin, asks how to get started, or has no Google Ads Account connected yet. A concrete Google Ads question goes straight to that task instead.
 ---
 
 # Get started with HYPD for Google Ads
