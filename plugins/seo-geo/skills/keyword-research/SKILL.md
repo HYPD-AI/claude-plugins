@@ -12,7 +12,7 @@ description: Research keywords for organic search with search volume, keyword di
    - `seo_related_keywords` with one `keyword` returns adjacent terms. `depth: 2` goes one step further, about 70 terms.
 3. Call `seo_keyword_overview` with a shortlist of up to 100. Each row has `search_volume`, `keyword_difficulty` from 0 to 100, `intent` with `secondary_intents`, `yearly_trend_percent` and `serp_features`. `ai_overview` among the features means Google answers the search itself, which lowers clicks. Keywords without data are left out of the rows.
 4. For a longer list that only needs sizes, `seo_keyword_search_volume` takes up to 1,000 keywords.
-5. Call `seo_google_trends` with up to 5 terms and `time_range: "past_5_years"`. `summary.keywords` gives each term's direction and its `seasonality.peak_months`. Values are relative interest from 0 to 100 within one call, not volume.
+5. Call `seo_google_trends` with up to 5 terms and `time_range: "past_5_years"`. In `summary`, `keywords` gives each term's direction and, under `seasonality`, its `peak_months`. Values are relative interest from 0 to 100 within one call, not volume.
 6. For the best candidates, the `serp-analysis` skill shows who ranks today.
 
 ## Present
