@@ -29,4 +29,14 @@ Develop on `main`. The directory tracks one branch per plugin, `release/search-c
 
 Raise `version` in the plugin's `.claude-plugin/plugin.json` and in `.claude-plugin/marketplace.json` on every change after a version is published.
 
+Every release needs a tag. Tag the released commit `<plugin folder>/v<version>`, for example `google-ads/v1.0.2`, and push the tag together with the release branch:
+
+```
+git push origin <commit>:release/<plugin folder>
+git tag <plugin folder>/v<version> <commit>
+git push origin <plugin folder>/v<version>
+```
+
+A release without its tag is not done.
+
 Workflows live at the repo root, outside the plugin folders. The directory scans each plugin folder, and its policy check flags install-then-run steps as download-and-execute.
