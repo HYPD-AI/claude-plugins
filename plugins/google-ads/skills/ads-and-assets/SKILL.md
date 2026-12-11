@@ -5,7 +5,7 @@ description: Write and edit Google Ads responsive search ads, add ad groups, man
 
 # Ads and assets
 
-GAQL field names in this skill show `name`, `id` and `date` in braces, as in `campaign.{name}`. Send them to `gads_run_gaql` without the braces.
+GAQL field names in this skill show `name`, `id`, `date` and `ad` in braces, as in `campaign.{name}`. Send them to `gads_run_gaql` without the braces.
 
 A change reaches Google in three steps: a Change Draft, the user's approval, the apply. Google applies nothing before the last one.
 
@@ -15,11 +15,11 @@ A change reaches Google in three steps: a Change Draft, the user's approval, the
 2. Ads with their text, strength and approval:
 
    ```sql
-   SELECT campaign.{name}, ad_group.{id}, ad_group.{name}, ad_group_ad.ad.{id}, ad_group_ad.status,
+   SELECT campaign.{name}, ad_group.{id}, ad_group.{name}, ad_group_ad.{ad}.{id}, ad_group_ad.status,
      ad_group_ad.ad_strength, ad_group_ad.policy_summary.approval_status,
      ad_group_ad.policy_summary.policy_topic_entries,
-     ad_group_ad.ad.responsive_search_ad.headlines,
-     ad_group_ad.ad.responsive_search_ad.descriptions, ad_group_ad.ad.final_urls
+     ad_group_ad.{ad}.responsive_search_ad.headlines,
+     ad_group_ad.{ad}.responsive_search_ad.descriptions, ad_group_ad.{ad}.final_urls
    FROM ad_group_ad WHERE ad_group_ad.status != 'REMOVED'
    ```
 
