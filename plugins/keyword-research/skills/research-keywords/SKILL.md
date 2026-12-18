@@ -14,7 +14,7 @@ Use the plugin's Keyword Research MCP for market estimates. The user's explicit 
 - `keyword_ad_forecast`: estimate impressions, clicks, CTR, average CPC and cost for up to 500 `keywords`. A fresh forecast requires a positive `max_cpc` in USD and `match_type` (`exact`, `phrase` or `broad`). `forecast_window` accepts `next_week`, `next_month` or `next_quarter` and defaults to `next_month`.
 - `keyword_locations_and_languages`: list the accepted country and language spellings. This static reference does not count toward lookup limits.
 
-A HYPD sign-in is required. A Google Ads Connection is not required: ideas and volumes use Google Keyword Planner when the user has a usable Google Ads Account and DataForSEO otherwise; forecasts use DataForSEO. Let the server choose the provider. Availability depends on Account permissions and data coverage. If tools are unavailable, explain that the plugin's MCP must be enabled and authenticated before retrieving estimates.
+A HYPD sign-in is required. A Google Ads Connection is not required: ideas and volumes use Google Keyword Planner when the user has a usable Google Ads Account and third-party market data otherwise; forecasts use third-party market data. Let the server choose the provider. Availability depends on Account permissions and data coverage. If tools are unavailable, explain that the plugin's MCP must be enabled and authenticated before retrieving estimates.
 
 ## Establish the research inputs
 
