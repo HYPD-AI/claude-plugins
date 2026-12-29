@@ -1,6 +1,6 @@
 ---
 name: product-check
-description: Check one product in Google Merchant Center, with its submitted title, price, availability and identifiers, its approval status per destination, and its issues. Use when the user asks about one named product, offer id or SKU: its approval, why it isn't showing, or its data.
+description: Check one product in Google Merchant Center, with its submitted title, price, availability and identifiers, its approval status per destination, and its issues. Use when the user names one product, offer id or SKU and asks whether it is approved, why it isn't showing, or what data Google has for it.
 ---
 
 # Check one product

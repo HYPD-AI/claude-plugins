@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "hypd-merchant-center",
   "displayName": "Google Merchant Center & Shopping Feed Audit by HYPD",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Audit your Google Merchant Center account in plain language: product feed health, disapproved products and why, single product checks, Google Shopping performance by product, brand and category, price benchmarks, competitor visibility and Google Ads links. Read-only: HYPD never changes your feed, products, prices or settings.",
   "author": {
     "name": "HYPD AI",
