@@ -98,6 +98,16 @@
       "category": "marketing",
       "homepage": "https://www.hypd.ai",
       "license": "MIT"
+    },
+    {
+      "name": "hypd-linkedin-ads",
+      "source": "./plugins/linkedin-ads",
+      "version": "1.0.0",
+      "displayName": "LinkedIn Ads Audit & Reports by HYPD for Campaign Manager",
+      "description": "Audit and report on your LinkedIn Ads in plain language: LinkedIn Ads audits, wasted spend and Audience Network checks, performance reports, performance drops, results by job title, seniority, industry and company, creative analysis with ad previews, lead form and conversion checks, targeting reviews and audience sizes. Read-only.",
+      "category": "marketing",
+      "homepage": "https://www.hypd.ai",
+      "license": "MIT"
     }
   ]
 }
