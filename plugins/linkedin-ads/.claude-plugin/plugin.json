@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "hypd-linkedin-ads",
+  "displayName": "LinkedIn Ads Audit & Reports by HYPD for Campaign Manager",
+  "version": "1.0.0",
+  "description": "Audit and report on your LinkedIn Ads in plain language: LinkedIn Ads audits, wasted spend and Audience Network checks, performance reports, performance drops, results by job title, seniority, industry and company, creative analysis with ad previews, lead form and conversion checks, targeting reviews and audience sizes. Read-only, so nothing in Campaign Manager changes.",
+  "author": {
+    "name": "HYPD AI",
+    "url": "https://www.hypd.ai"
+  },
+  "homepage": "https://www.hypd.ai",
+  "documentationUrl": "https://feedback.hypd.ai/en/help/articles/3307666-linkedin-ads-connector",
+  "supportUrl": "https://feedback.hypd.ai/en/help",
+  "privacyPolicyUrl": "https://www.hypd.ai/privacy",
+  "termsOfServiceUrl": "https://www.hypd.ai/terms",
+  "repository": "https://github.com/HYPD-AI/claude-plugins",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "linkedin ads",
+    "linkedin campaign manager",
+    "linkedin ads audit",
+    "linkedin ads report",
+    "linkedin marketing",
+    "b2b marketing",
+    "b2b ads",
+    "wasted spend",
+    "job title targeting",
+    "audience size",
+    "lead gen forms",
+    "creative analysis",
+    "ad previews"
+  ]
+}
