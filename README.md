@@ -12,6 +12,7 @@ Plugins that let Claude analyze your marketing data through HYPD's MCP servers. 
 | Meta Ads Audit & Management by HYPD for Facebook & Instagram Ads | `plugins/meta-ads` | `facebookads.hypd.ai/mcp/claude` |
 | SEO & GEO by HYPD: AI Visibility, Keywords, Competitors & Page Audits | `plugins/seo-geo` | `seo.hypd.ai/mcp/claude` |
 | Google Merchant Center & Shopping Feed Audit by HYPD | `plugins/merchant-center` | `merchantcenter.hypd.ai/mcp/claude` |
+| Microsoft Ads Audit & Management by HYPD for Bing Ads | `plugins/microsoft-ads` | `microsoftads.hypd.ai/mcp/claude` |
 
 ## Install
 
@@ -26,7 +27,7 @@ In Claude Code:
 
 ## Releasing
 
-Develop on `main`. The directory tracks one branch per plugin, `release/search-console`, `release/keyword-research`, `release/google-analytics`, `release/google-tag-manager`, `release/google-ads`, `release/meta-ads`, `release/seo-geo` and `release/merchant-center`, not `main`. To release, fast-forward the plugin's release branch to a commit on `main`. The directory scans the new commit, and an Anthropic reviewer publishes each version.
+Develop on `main`. The directory tracks one branch per plugin, `release/search-console`, `release/keyword-research`, `release/google-analytics`, `release/google-tag-manager`, `release/google-ads`, `release/meta-ads`, `release/seo-geo`, `release/merchant-center` and `release/microsoft-ads`, not `main`. To release, fast-forward the plugin's release branch to a commit on `main`. The directory scans the new commit, and an Anthropic reviewer publishes each version.
 
 Raise `version` in the plugin's `.claude-plugin/plugin.json` and in `.claude-plugin/marketplace.json` on every change after a version is published.
 
