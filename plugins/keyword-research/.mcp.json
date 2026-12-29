@@ -2,7 +2,7 @@
   "mcpServers": {
     "hypd-keyword-research": {
       "type": "http",
-      "url": "https://keywordresearch.hypd.ai/mcp"
+      "url": "https://keywordresearch.hypd.ai/mcp/claude"
     }
   }
 }

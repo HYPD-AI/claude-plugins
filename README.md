@@ -5,7 +5,7 @@ Plugins that let Claude analyze your marketing data through HYPD's MCP servers. 
 | Plugin | Folder | MCP server |
 | --- | --- | --- |
 | SEO Reports by HYPD for Google Search Console | `plugins/search-console` | `searchconsole.hypd.ai/mcp/claude` |
-| Keyword Research by HYPD AI | `plugins/keyword-research` | `keywordresearch.hypd.ai/mcp` |
+| Keyword Research by HYPD AI | `plugins/keyword-research` | `keywordresearch.hypd.ai/mcp/claude` |
 | GA4 Reports by HYPD for Google Analytics | `plugins/google-analytics` | `googleanalytics.hypd.ai/mcp/claude` |
 | GTM Audits by HYPD for Google Tag Manager | `plugins/google-tag-manager` | `tagmanager.hypd.ai/mcp/claude` |
 | Google Ads Audit & Management by HYPD | `plugins/google-ads` | `googleads.hypd.ai/mcp/claude` |
