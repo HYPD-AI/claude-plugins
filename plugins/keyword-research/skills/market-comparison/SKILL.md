@@ -6,9 +6,9 @@ description: Compare search demand and click costs for the same keywords across 
 # Compare markets
 
 1. Get the keywords and the markets to compare. Keep it to the markets the user names, or suggest up to four likely ones and ask before running more.
-2. Check the exact country and language spellings with `keyword_locations_and_languages`. It's free.
+2. Check that the countries and languages are covered with `keyword_locations_and_languages`. It's free.
 3. Translate the keywords for each language market yourself and say so; a literal translation isn't always the phrase people search. Show the user the translated list.
-4. Call `keyword_search_volume` once per market with all its keywords (up to 500 per call). Each market is one fresh lookup.
+4. Call `keyword_search_volume` once per market with all its keywords (up to 1,000 per call). For a state or city, add `region` and `city`. Each market is one lookup.
 
 ## Present
 

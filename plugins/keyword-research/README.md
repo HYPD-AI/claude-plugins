@@ -1,12 +1,12 @@
 # Keyword Research by HYPD AI
 
-Keyword research for paid search and SEO with Claude. Ask for keyword ideas, search volumes, CPCs and competition for any supported country and language, build a keyword plan for a Google Ads campaign, forecast what it would cost, or find topics for SEO content. No ad account is needed to start. With Google Ads connected in HYPD, ideas and volumes come from Google Keyword Planner.
+Keyword research for paid search and SEO with Claude. Ask for keyword ideas, search volumes, CPCs and competition for any supported country and language, build a keyword plan for a Google Ads campaign, forecast what it would cost, or find topics for SEO content. No ad account is needed to start. With Google Ads connected in HYPD, ideas, volumes and forecasts come from Google Keyword Planner where available.
 
 ## What it does
 
-- **Keyword ideas and volumes**: related keywords from up to 15 seeds, and volume, CPC, competition, top-of-page bids and 12-month trends for up to 500 keywords at once.
+- **Keyword ideas and volumes**: related keywords from up to 20 seeds, and volume, CPC, competition, top-of-page bids and 12-month trends for up to 1,000 keywords at once.
 - **Campaign keyword plans**: keywords grouped into ad groups with match types, bids and negatives.
-- **Budget forecasts**: impressions, clicks, CTR, CPC and cost at a bid and match type.
+- **Budget forecasts**: total clicks, average CPC and cost for a keyword list at a bid and match type.
 - **SEO content keywords**: topic clusters by search intent and seasonality.
 - **Market comparison**: demand and click costs across countries and languages.
 - **Negative keyword ideas**: related searches with the wrong intent, grouped by reason.
@@ -21,6 +21,6 @@ In Claude Code: `/plugin install hypd-keyword-research --marketplace HYPD-AI/cla
 
 ## Data
 
-The plugin's skills are instructions only. Lookups run through HYPD's MCP server at `keywordresearch.hypd.ai`, which uses Google Keyword Planner when your Google Ads account is connected and DataForSEO otherwise. Fresh lookups count against your HYPD lookup allowance; re-reading a stored result is free for 24 hours. HYPD is read-only: it never creates or changes campaigns, bids or budgets. See the [privacy policy](https://www.hypd.ai/privacy).
+The plugin's skills are instructions only. Lookups run through HYPD's MCP server at `keywordresearch.hypd.ai`, which uses Google Keyword Planner where available when your Google Ads account is connected, and third-party market data otherwise. Lookups count against your HYPD lookup allowance. Paging or re-sorting a result doesn't. HYPD is read-only: it never creates or changes campaigns, bids or budgets. See the [privacy policy](https://www.hypd.ai/privacy).
 
 HYPD AI is an independent product and is not affiliated with or endorsed by Google. Google Ads and Keyword Planner are trademarks of Google LLC.
