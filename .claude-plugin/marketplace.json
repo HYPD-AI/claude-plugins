@@ -78,6 +78,16 @@
       "category": "marketing",
       "homepage": "https://www.hypd.ai",
       "license": "MIT"
+    },
+    {
+      "name": "hypd-merchant-center",
+      "source": "./plugins/merchant-center",
+      "version": "1.0.0",
+      "displayName": "Google Merchant Center & Shopping Feed Audit by HYPD",
+      "description": "Audit your Google Merchant Center account in plain language: product feed health, disapproved products and why, single product checks, Google Shopping performance by product, brand and category, price benchmarks, competitor visibility and Google Ads links. Read-only.",
+      "category": "marketing",
+      "homepage": "https://www.hypd.ai",
+      "license": "MIT"
     }
   ]
 }

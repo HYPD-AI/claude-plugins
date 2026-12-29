@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hypd-merchant-center": {
+      "type": "http",
+      "url": "https://merchantcenter.hypd.ai/mcp/claude"
+    }
+  }
+}
