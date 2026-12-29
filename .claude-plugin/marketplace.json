@@ -88,6 +88,16 @@
       "category": "marketing",
       "homepage": "https://www.hypd.ai",
       "license": "MIT"
+    },
+    {
+      "name": "hypd-microsoft-ads",
+      "source": "./plugins/microsoft-ads",
+      "version": "1.0.0",
+      "displayName": "Microsoft Ads Audit & Management by HYPD for Bing Ads",
+      "description": "Audit and manage your Microsoft Ads (Bing Ads) Accounts in plain language: Microsoft Ads audits, wasted spend and search terms, performance reports, performance drops, conversion goal and UET tag checks, Performance Max reviews, and keyword, budget, bid, ad, targeting and campaign changes you approve before they reach Microsoft.",
+      "category": "marketing",
+      "homepage": "https://www.hypd.ai",
+      "license": "MIT"
     }
   ]
 }

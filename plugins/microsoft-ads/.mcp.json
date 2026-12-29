@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hypd-microsoft-ads": {
+      "type": "http",
+      "url": "https://microsoftads.hypd.ai/mcp/claude"
+    }
+  }
+}
