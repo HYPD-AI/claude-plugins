@@ -5,7 +5,7 @@ description: Help someone new to Keyword Research by HYPD AI run a first keyword
 
 # Get started with Keyword Research by HYPD AI
 
-Keyword Research by HYPD AI finds keyword ideas, search volumes, CPCs, competition and ad traffic forecasts for a country and language. No ad account is needed to start. With Google Ads connected in HYPD, ideas and volumes come from Google Keyword Planner instead of market estimates.
+Keyword Research by HYPD AI finds keyword ideas, search volumes, CPCs, competition and ad traffic forecasts for a country and language. No ad account is needed to start. With Google Ads connected in HYPD, ideas, volumes and forecasts come from Google Keyword Planner where available, instead of third-party market data.
 
 ## Show the steps
 
