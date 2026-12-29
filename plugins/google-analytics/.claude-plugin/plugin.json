@@ -2,7 +2,7 @@
   "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
   "name": "hypd-google-analytics",
   "displayName": "GA4 Reports by HYPD for Google Analytics",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Web analytics on your Google Analytics 4 data in plain language: GA4 traffic reports, traffic drops and spikes, tracking health checks, campaign and channel performance, landing pages, e-commerce products, funnels and realtime checks. Read-only: HYPD never changes your property, events or settings.",
   "author": {
     "name": "HYPD AI",

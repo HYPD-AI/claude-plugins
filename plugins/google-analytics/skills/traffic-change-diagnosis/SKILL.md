@@ -10,7 +10,7 @@ description: Find out why website traffic, conversions or revenue dropped or spi
 3. Size it. Call `ga4_run_report` with two `date_ranges`, a window after the change and an equal window before it that covers the same weekdays, with no dimensions. It returns one row per period.
 4. Find where it sits. Repeat the comparison with one dimension at a time:
    - `sessionDefaultChannelGroup`: one channel down points at that source, such as paused campaigns or lost rankings.
-   - `landingPagePlusQueryString`, or `ga4_get_landing_page_performance`: a few pages down points at those pages.
+   - `landingPage`: a few pages down points at those pages.
    - `deviceCategory` and `country`: a change on one device or in one market narrows the cause.
 5. Separate traffic from tracking:
    - Sessions stable and conversions down means the site converts worse, or the conversion event stopped arriving. Check the event with `ga4_run_report` on `dimensions: ["date", "eventName"]` and `metrics: ["eventCount"]`.
