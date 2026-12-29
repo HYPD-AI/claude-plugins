@@ -1,0 +1,34 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "hypd-merchant-center",
+  "displayName": "Google Merchant Center & Shopping Feed Audit by HYPD",
+  "version": "1.0.0",
+  "description": "Audit your Google Merchant Center account in plain language: product feed health, disapproved products and why, single product checks, Google Shopping performance by product, brand and category, price benchmarks, competitor visibility and Google Ads links. Read-only: HYPD never changes your feed, products, prices or settings.",
+  "author": {
+    "name": "HYPD AI",
+    "url": "https://www.hypd.ai"
+  },
+  "homepage": "https://www.hypd.ai",
+  "documentationUrl": "https://feedback.hypd.ai/en/help/articles/1619416-google-merchant-center-connector",
+  "supportUrl": "https://feedback.hypd.ai/en/help",
+  "privacyPolicyUrl": "https://www.hypd.ai/privacy",
+  "termsOfServiceUrl": "https://www.hypd.ai/terms",
+  "repository": "https://github.com/HYPD-AI/claude-plugins",
+  "license": "MIT",
+  "icon": "./.claude-plugin/icon.png",
+  "keywords": [
+    "google merchant center",
+    "merchant center",
+    "google shopping",
+    "shopping feed",
+    "product feed",
+    "feed audit",
+    "disapproved products",
+    "product disapprovals",
+    "merchant center issues",
+    "shopping performance",
+    "price competitiveness",
+    "competitive visibility",
+    "free listings"
+  ]
+}
