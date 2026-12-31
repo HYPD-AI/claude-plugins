@@ -8,7 +8,7 @@ Work on SEO and GEO in plain language with Claude. Ask whether AI answers name y
 - **Organic traffic drops**: sizes a drop in Search Console, finds the pages and queries behind it, and checks indexing, the live results page and GA4.
 - **Page audits**: status, title, meta description, canonical, headings, structured data, and Lighthouse speed with Core Web Vitals for one page.
 - **Keyword research**: ideas, search volume, keyword difficulty, intent and trends.
-- **SERP analysis**: who ranks for a keyword, People Also Ask, featured snippets and the AI Overview.
+- **SERP analysis**: who ranks for a keyword, People Also Ask and the AI Overview.
 - **Indexing checks**: Google's verdict for a URL, its canonical, last crawl and the sitemaps.
 - **Competitor gaps**: organic competitors, their footprint and the keywords they rank for that you don't.
 - **Content briefs**: keyword, intent, questions to answer and the structure of ranking pages.
@@ -26,6 +26,6 @@ Add it from **Plugins** in Claude.
 
 The plugin's skills are instructions only. Data is read through HYPD's MCP server, using the access you grant when you connect. HYPD is read-only: it can't change your site, your Search Console property or your GA4 property, and it can't request indexing or submit sitemaps.
 
-Search Console and GA4 figures are your own measured data. Keyword, results-page, competitor and backlink figures are third-party estimates. AI visibility checks send a question to an OpenAI model with web search. Answers vary between runs and can differ from what a user of an AI assistant sees. The plugin's listing links HYPD's privacy policy.
+Search Console and GA4 figures are your own measured data. Keyword, results-page, competitor and backlink figures are third-party estimates. AI visibility checks send a question to an AI assistant 3 times. Answers vary between runs and can differ from what a user of an AI assistant sees. The plugin's listing links HYPD's privacy policy.
 
-HYPD AI is an independent product and is not affiliated with or endorsed by Google or OpenAI. Google Search Console and Google Analytics are trademarks of Google LLC.
+HYPD AI is an independent product and is not affiliated with or endorsed by Google. Google Search Console and Google Analytics are trademarks of Google LLC.
