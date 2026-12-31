@@ -13,7 +13,7 @@ description: Analyze Google's results page for a keyword, including who ranks, P
    - The kind of pages that rank: guides, comparison lists, product pages, tools, forums.
    - The People Also Ask questions, which are the questions a page on the topic should answer.
    - How far down the first organic result sits. A high `page_position` for organic position 1 means an AI Overview or other blocks push it down.
-6. To see how a top result is built, call `seo_page_outline` with its full URL. A row without `url` names only the domain, so ask the user for the page's address instead of guessing one. To compare the ranking sites' strength, `seo_competitor_domain_overview` takes them in `domains` in one call.
+6. To see how a top result is built, call `seo_page_content` with its full URL and `include: ["headings", "markdown"]`. A row without `url` names only the domain, so ask the user for the page's address instead of guessing one. To compare the ranking sites' strength, `seo_competitor_domain_overview` takes them in `domains` in one call.
 
 ## Report
 
