@@ -16,7 +16,7 @@ description: Check whether a page is indexed by Google and why not, using Search
 
    "Crawled - currently not indexed" usually points to thin or duplicate content. "Discovered - currently not indexed" points to weak internal links or crawl budget.
 4. Call `seo_gsc_list_sitemaps`. Each sitemap has the time Google last read it, `errors` and `warnings`. HYPD can't read the URLs inside a sitemap, so it can't confirm that one lists the page.
-5. When Google's verdict and the user's expectation disagree, call `seo_page_audit` with the URL. It shows the live `status_code`, `canonical` under `meta` and whether the page redirects, which is what Google will see on its next crawl.
+5. When Google's verdict and the user's expectation disagree, call `seo_page_audit` with the URL in `urls`. It shows the live `page_status_code`, `canonical` and whether the page redirects, which is what Google will see on its next crawl. `seo_page_content` with `include: ["meta"]` shows a noindex tag.
 
 ## Answer
 
